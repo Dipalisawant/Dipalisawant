@@ -1,16 +1,26 @@
-## Hi there 👋
+# 👋 Hi, I'm Dipali Savant
 
-<!--
-**Dipalisawant/Dipalisawant** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💫 About Me
+I’m a Cloud & DevOps Engineer passionate about building scalable, secure, and automated cloud systems.
 
-Here are some ideas to get you started:
+I focus on:
+- ☁️ AWS Cloud Architecture
+- 🐳 Docker & Kubernetes
+- ⚙️ CI/CD Pipeline Automation
+- 🛠️ Infrastructure as Code (Terraform)
+- 📊 Monitoring & Observability
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I believe in:
+Build fast. Automate smart. Improve continuously. 🚀
+
+---
+
+## 💻 Tech Stack
+AWS | Docker | Kubernetes | Jenkins | GitHub Actions | Terraform | Linux | Python
+
+---
+
+## 📫 Connect With Me
+- Email: dipalisawant9686@gmail.com
+- LinkedIn: www.linkedin.com/in/dipalisavant 
+
